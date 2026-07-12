@@ -1,0 +1,596 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+/*=========================
+ HERO
+=========================*/
+
+.hero{
+    /*=Ayuda al header a aumentar segun el contenido=*/
+    position:relative;
+    width:100%;
+    min-height: 100vh;
+    height:auto;
+
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding-top: 120px;
+    padding-bottom: 60px;
+}
+
+/*=========================
+ MENU
+=========================*/
+
+.menu{
+    position:absolute;
+    top:0;
+    left:0;
+
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:25px 5%;
+}
+
+.menu-links{
+    display:flex;
+    gap:40px;
+}
+
+.menu-links a{
+    color:#fff;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:600;
+
+    display:flex;
+    align-items:center;
+    gap:8px;
+
+    transition:.3s;
+}
+
+.menu-links a:hover{
+    color:#2ed1c5;
+}
+
+.menu-icons{
+    display:flex;
+    gap:18px;
+    align-items:center;
+}
+
+.search{
+    background:none;
+    border:none;
+    color:#fff;
+    font-size:22px;
+    cursor:pointer;
+}
+
+.search:hover{
+    color:#2ed1c5;
+}
+
+.language{
+    border:2px solid white;
+    background:transparent;
+    color:white;
+    padding:10px 18px;
+    border-radius:8px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.language:hover{
+    background:white;
+    color:#222;
+}
+
+/*=========================
+ TEXTO HERO
+=========================*/
+
+.hero-text{
+    color:white;
+    text-align:center;
+    max-width:1200px;
+    width: 100%;
+    padding:20px;
+    margin-top: 100px;
+}
+
+.hero-text h1{
+    font-size: 4rem;
+    font-weight: 800;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 3px 3px 10px rgba(0,0,0,.7);
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.hero-text p{
+    font-size: 1.3rem;
+    color: white;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,.6);
+    line-height: 1.6;
+}
+
+.footer{
+    background:#0b3d2e;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.footer h3{
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.social-icons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.social-icons a{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:white;
+    color:#0b3d2e;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.social-icons a:hover{
+    background:#2ed1c5;
+    color:white;
+    transform:translateY(-5px);
+}
+
+.footer p{
+    margin-top:15px;
+    font-size:15px;
+}
+
+/*=========================
+ CUADRO DE IMAGENES Y ENLACES
+=========================*/
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    max-width: 1200px;
+    margin: 40px auto 0;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    text-decoration:none;
+    color:black;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    text-align:center;
+    padding:15px;
+}
+
+.titulo3{
+   text-align: center;
+    font-size: 2.5rem;
+    color: #fff;
+    font-weight: bold;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,.8); 
+}
+
+.contact-header{
+    background:#0b3d2e;
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.contact-header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.contact-header p{
+    font-size:1.2rem;
+}
+
+.contacto{
+    max-width:1200px;
+    margin:60px auto;
+    padding:20px;
+
+    display:grid;
+    grid-template-columns:1fr 2fr;
+    gap:40px;
+}
+
+.contacto-info{
+    background:#0b3d2e;
+    color:white;
+    border-radius:15px;
+    padding:30px;
+}
+
+.contacto-info h2{
+    margin-bottom:25px;
+}
+
+.contacto-info p{
+    margin-bottom:20px;
+    font-size:18px;
+    display:flex;
+    gap:15px;
+    align-items:flex-start;
+}
+
+.contacto-form{
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.contacto-form h2{
+    margin-bottom:25px;
+    color:#0b3d2e;
+}
+
+.contacto-form form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contacto-form input,
+.contacto-form textarea{
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.contacto-form input:focus,
+.contacto-form textarea:focus{
+    outline:none;
+    border:2px solid #2ed1c5;
+}
+
+.contacto-form button{
+    background:#0b3d2e;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+.contacto-form button:hover{
+    background:#2ed1c5;
+}
+
+@media(max-width:768px){
+
+.contacto{
+    grid-template-columns:1fr;
+}
+
+.contact-header h1{
+    font-size:2.2rem;
+}
+
+}
+
+/*=========================
+ BOTÓN FLOTANTE WHATSAPP
+=========================*/
+
+.whatsapp-texto{
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    box-shadow: 0 6px 15px rgba(0,0,0,.3);
+    transition: .3s;
+    z-index: 1000;
+}
+
+.whatsapp-texto i{
+    font-size: 30px;
+}
+
+.whatsapp-texto:hover{
+    background:#20ba5a;
+    transform: translateY(-4px);
+}
+
+.plan-viaje{
+    max-width:1200px;
+    margin:80px auto;
+    padding:20px;
+}
+
+.plan-viaje h2{
+    text-align:center;
+    font-size:40px;
+    color:#0b3d2e;
+    margin-bottom:15px;
+}
+
+.intro{
+    text-align:center;
+    max-width:700px;
+    margin:0 auto 50px;
+    font-size:18px;
+    color:#555;
+}
+
+.plan-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.plan-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.plan-card:hover{
+    transform:translateY(-8px);
+}
+
+.plan-card i{
+    font-size:50px;
+    color:#0b3d2e;
+    margin-bottom:20px;
+}
+
+.plan-card h3{
+    margin-bottom:15px;
+    color:#0b3d2e;
+}
+
+.plan-card p{
+    color:#666;
+    line-height:1.6;
+}
+
+/*=========================
+ MAPA
+=========================*/
+
+.mapa-costa-rica{
+
+    max-width:1000px;
+    margin:80px auto;
+    text-align:center;
+
+}
+
+.mapa-costa-rica h2{
+
+    color:#0b3d2e;
+    font-size:40px;
+    margin-bottom:20px;
+
+}
+
+.mapa{
+
+    position:relative;
+    display:inline-block;
+
+}
+
+.mapa img{
+
+    width:100%;
+    max-width:650px;
+
+}
+
+.punto{
+
+    position:absolute;
+    background:#0b3d2e;
+    color:white;
+    text-decoration:none;
+    padding:8px 14px;
+    border-radius:25px;
+    font-size:14px;
+    transition:.3s;
+
+}
+
+.punto:hover{
+
+    background:#2ed1c5;
+    transform:scale(1.1);
+
+}
+
+/* Posiciones */
+
+.guanacaste{
+
+    top:90px;
+    left:70px;
+
+}
+
+.arenal{
+
+    top:140px;
+    left:180px;
+
+}
+
+.monteverde{
+
+    top:220px;
+    left:140px;
+
+}
+
+.manuel{
+
+    top:330px;
+    left:180px;
+
+}
+
+.tortuguero{
+
+    top:80px;
+    right:90px;
+
+}
+
+.caribe{
+
+    top:230px;
+    right:40px;
+
+}
+
+.chirripo{
+
+    bottom:220px;
+    right:160px;
+
+}
+
+.corcovado{
+
+    bottom:40px;
+    left:90px;
+
+}
+
+/*=========================
+ INFORMACIÓN
+=========================*/
+
+.info-viaje{
+
+    max-width:1200px;
+    margin:80px auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:30px;
+
+}
+
+.info-card{
+
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+}
+
+.info-card i{
+
+    font-size:50px;
+    color:#0b3d2e;
+    margin-bottom:20px;
+
+}
+
+.info-card h3{
+
+    margin-bottom:20px;
+    color:#0b3d2e;
+
+}
+
+.info-card p{
+
+    margin-bottom:20px;
+    line-height:1.6;
+
+}
+
+.info-card ul{
+
+    padding-left:20px;
+    line-height:2;
+
+}
